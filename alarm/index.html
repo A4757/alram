@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Alarm Clock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Alarm Clock</h1>
+        <input type="time" id="alarmTime">
+        <div>
+            <button id="setButton" type="button">Set Alarm</button>
+            <button id="stopButton" type="button">Stop Alarm</button>
+
+        </div>
+        <div id="status"></div>
+    </div>
+
+    <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
